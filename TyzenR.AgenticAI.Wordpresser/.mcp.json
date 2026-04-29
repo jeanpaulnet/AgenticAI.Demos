@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "wordpress": {
+      "command": "npx",
+      "args": ["-y", "@node2flow/wordpress-mcp"],
+      "env": {
+        "WORDPRESS_SITE_URL": "https://futurecaps.com",
+        "WORDPRESS_USERNAME": "futurecapsadvisor",
+        "WORDPRESS_APP_PASSWORD": "Automation1!"
+      }
+    }
+  }
+}

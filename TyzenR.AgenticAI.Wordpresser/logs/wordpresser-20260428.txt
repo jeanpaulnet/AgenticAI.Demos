@@ -1,0 +1,136 @@
+2026-04-28 23:25:51.642 -04:00 [INF] ==========================================
+2026-04-28 23:25:51.670 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-28 23:25:51.671 -04:00 [INF] ==========================================
+2026-04-28 23:25:51.672 -04:00 [INF] 
+2026-04-28 23:25:52.162 -04:00 [INF] [WP] Auth check → https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-28 23:25:52.200 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/jwt-auth/v1/token
+2026-04-28 23:25:52.203 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/jwt-auth/v1/token
+2026-04-28 23:25:52.228 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-28 23:25:52.229 -04:00 [INF] Hosting environment: Production
+2026-04-28 23:25:52.230 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-28 23:25:52.387 -04:00 [INF] Received HTTP response headers after 182.6115ms - 429
+2026-04-28 23:25:52.389 -04:00 [INF] End processing HTTP request after 193.7929ms - 429
+2026-04-28 23:25:52.391 -04:00 [ERR] [WP] JWT token fetch failed (429): <!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>429 Too Many Requests</title>
+		<meta name="description" content="">
+		<meta name="author" content="">
+
+		<style>
+		body {
+			background-color: #f8f8f8;
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			color
+2026-04-28 23:25:52.391 -04:00 [INF] Start processing HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-28 23:25:52.392 -04:00 [INF] Sending HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-28 23:25:52.415 -04:00 [INF] Received HTTP response headers after 22.9708ms - 401
+2026-04-28 23:25:52.417 -04:00 [INF] End processing HTTP request after 25.1033ms - 401
+2026-04-28 23:25:52.419 -04:00 [ERR] [WP] Credential check FAILED (401): {"code":"rest_not_logged_in","message":"You are not currently logged in.","data":{"status":401}}
+2026-04-28 23:25:52.419 -04:00 [ERR] [WP] → Go to WP Admin → Users → Profile → Application Passwords, revoke the old password, generate a new one, and update WordPressAppPassword in WordpresserConstants.
+2026-04-28 23:25:52.420 -04:00 [ERR] [AGENT] WordPress credential validation failed — aborting. See instructions above.
+2026-04-28 23:26:58.754 -04:00 [INF] ==========================================
+2026-04-28 23:26:58.788 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-28 23:26:58.788 -04:00 [INF] ==========================================
+2026-04-28 23:26:58.789 -04:00 [INF] 
+2026-04-28 23:26:58.941 -04:00 [INF] [WP] Auth check → https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-28 23:26:58.979 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/jwt-auth/v1/token
+2026-04-28 23:26:58.982 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/jwt-auth/v1/token
+2026-04-28 23:26:59.009 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-28 23:26:59.010 -04:00 [INF] Hosting environment: Production
+2026-04-28 23:26:59.010 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-28 23:27:01.397 -04:00 [INF] Received HTTP response headers after 2412.8893ms - 403
+2026-04-28 23:27:01.400 -04:00 [INF] End processing HTTP request after 2425.362ms - 403
+2026-04-28 23:27:01.402 -04:00 [ERR] [WP] JWT token fetch failed (403): {"code":"[jwt_auth] incorrect_password","message":"The provided password is an invalid application password.","data":{"status":403}}
+2026-04-28 23:27:01.402 -04:00 [INF] Start processing HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-28 23:27:01.403 -04:00 [INF] Sending HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-28 23:27:01.432 -04:00 [INF] Received HTTP response headers after 29.0495ms - 401
+2026-04-28 23:27:01.434 -04:00 [INF] End processing HTTP request after 32.0479ms - 401
+2026-04-28 23:27:01.436 -04:00 [ERR] [WP] Credential check FAILED (401): {"code":"rest_not_logged_in","message":"You are not currently logged in.","data":{"status":401}}
+2026-04-28 23:27:01.437 -04:00 [ERR] [WP] → Go to WP Admin → Users → Profile → Application Passwords, revoke the old password, generate a new one, and update WordPressAppPassword in WordpresserConstants.
+2026-04-28 23:27:01.438 -04:00 [ERR] [AGENT] WordPress credential validation failed — aborting. See instructions above.
+2026-04-28 23:27:23.138 -04:00 [INF] ==========================================
+2026-04-28 23:27:23.175 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-28 23:27:23.175 -04:00 [INF] ==========================================
+2026-04-28 23:27:23.176 -04:00 [INF] 
+2026-04-28 23:27:23.332 -04:00 [INF] [WP] Auth check → https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-28 23:27:23.372 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/jwt-auth/v1/token
+2026-04-28 23:27:23.375 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/jwt-auth/v1/token
+2026-04-28 23:27:23.400 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-28 23:27:23.401 -04:00 [INF] Hosting environment: Production
+2026-04-28 23:27:23.402 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-28 23:27:23.680 -04:00 [INF] Received HTTP response headers after 302.7006ms - 429
+2026-04-28 23:27:23.682 -04:00 [INF] End processing HTTP request after 314.2713ms - 429
+2026-04-28 23:27:23.684 -04:00 [ERR] [WP] JWT token fetch failed (429): <!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>429 Too Many Requests</title>
+		<meta name="description" content="">
+		<meta name="author" content="">
+
+		<style>
+		body {
+			background-color: #f8f8f8;
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			color
+2026-04-28 23:27:23.685 -04:00 [INF] Start processing HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-28 23:27:23.685 -04:00 [INF] Sending HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-28 23:27:23.717 -04:00 [INF] Received HTTP response headers after 31.8014ms - 401
+2026-04-28 23:27:23.718 -04:00 [INF] End processing HTTP request after 33.469ms - 401
+2026-04-28 23:27:23.719 -04:00 [ERR] [WP] Credential check FAILED (401): {"code":"rest_not_logged_in","message":"You are not currently logged in.","data":{"status":401}}
+2026-04-28 23:27:23.720 -04:00 [ERR] [WP] → Go to WP Admin → Users → Profile → Application Passwords, revoke the old password, generate a new one, and update WordPressAppPassword in WordpresserConstants.
+2026-04-28 23:27:23.720 -04:00 [ERR] [AGENT] WordPress credential validation failed — aborting. See instructions above.
+2026-04-28 23:27:46.762 -04:00 [INF] ==========================================
+2026-04-28 23:27:46.789 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-28 23:27:46.790 -04:00 [INF] ==========================================
+2026-04-28 23:27:46.790 -04:00 [INF] 
+2026-04-28 23:27:46.959 -04:00 [INF] [WP] Auth check → https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-28 23:27:46.999 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/jwt-auth/v1/token
+2026-04-28 23:27:47.002 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/jwt-auth/v1/token
+2026-04-28 23:27:47.027 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-28 23:27:47.028 -04:00 [INF] Hosting environment: Production
+2026-04-28 23:27:47.029 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-28 23:27:47.284 -04:00 [INF] Received HTTP response headers after 281.2337ms - 429
+2026-04-28 23:27:47.287 -04:00 [INF] End processing HTTP request after 292.821ms - 429
+2026-04-28 23:27:47.288 -04:00 [ERR] [WP] JWT token fetch failed (429): <!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>429 Too Many Requests</title>
+		<meta name="description" content="">
+		<meta name="author" content="">
+
+		<style>
+		body {
+			background-color: #f8f8f8;
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			color
+2026-04-28 23:27:47.289 -04:00 [INF] Start processing HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-28 23:27:47.290 -04:00 [INF] Sending HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-28 23:27:47.321 -04:00 [INF] Received HTTP response headers after 31.1417ms - 401
+2026-04-28 23:27:47.322 -04:00 [INF] End processing HTTP request after 32.8469ms - 401
+2026-04-28 23:27:47.323 -04:00 [ERR] [WP] Credential check FAILED (401): {"code":"rest_not_logged_in","message":"You are not currently logged in.","data":{"status":401}}
+2026-04-28 23:27:47.324 -04:00 [ERR] [WP] → Go to WP Admin → Users → Profile → Application Passwords, revoke the old password, generate a new one, and update WordPressAppPassword in WordpresserConstants.
+2026-04-28 23:27:47.324 -04:00 [ERR] [AGENT] WordPress credential validation failed — aborting. See instructions above.
+2026-04-28 23:28:44.213 -04:00 [INF] ==========================================
+2026-04-28 23:28:44.248 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-28 23:28:44.248 -04:00 [INF] ==========================================
+2026-04-28 23:28:44.249 -04:00 [INF] 
+2026-04-28 23:28:44.411 -04:00 [INF] [WP] Auth check → https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-28 23:28:44.484 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/jwt-auth/v1/token
+2026-04-28 23:28:44.486 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/jwt-auth/v1/token
+2026-04-28 23:28:44.512 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-28 23:28:44.513 -04:00 [INF] Hosting environment: Production
+2026-04-28 23:28:44.514 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-28 23:28:46.827 -04:00 [INF] Received HTTP response headers after 2339.6488ms - 403
+2026-04-28 23:28:46.830 -04:00 [INF] End processing HTTP request after 2350.6389ms - 403
+2026-04-28 23:28:46.832 -04:00 [ERR] [WP] JWT token fetch failed (403): {"code":"[jwt_auth] incorrect_password","message":"The provided password is an invalid application password.","data":{"status":403}}
+2026-04-28 23:28:46.833 -04:00 [INF] Start processing HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-28 23:28:46.833 -04:00 [INF] Sending HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-28 23:28:46.855 -04:00 [INF] Received HTTP response headers after 21.0159ms - 401
+2026-04-28 23:28:46.856 -04:00 [INF] End processing HTTP request after 23.4191ms - 401
+2026-04-28 23:28:46.857 -04:00 [ERR] [WP] Credential check FAILED (401): {"code":"rest_not_logged_in","message":"You are not currently logged in.","data":{"status":401}}
+2026-04-28 23:28:46.858 -04:00 [ERR] [WP] → Go to WP Admin → Users → Profile → Application Passwords, revoke the old password, generate a new one, and update WordPressAppPassword in WordpresserConstants.
+2026-04-28 23:28:46.859 -04:00 [ERR] [AGENT] WordPress credential validation failed — aborting. See instructions above.

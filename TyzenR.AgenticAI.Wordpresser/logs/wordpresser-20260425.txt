@@ -1,0 +1,596 @@
+2026-04-25 00:03:01.282 -04:00 [INF] ==========================================
+2026-04-25 00:03:01.307 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 00:03:01.308 -04:00 [INF] ==========================================
+2026-04-25 00:03:01.308 -04:00 [INF] 
+2026-04-25 00:03:03.124 -04:00 [INF] ==================================================
+2026-04-25 00:03:03.125 -04:00 [INF]  TyzenR Wordpresser Agent v1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 00:03:03.125 -04:00 [INF] ==================================================
+2026-04-25 00:03:03.135 -04:00 [INF] [AGENT] Loaded 1345 companies from screens.csv.
+2026-04-25 00:03:03.136 -04:00 [INF] [AGENT] Today limits — Create: 0/1  Update: 0/0
+2026-04-25 00:03:03.136 -04:00 [INF] [AGENT] Waiting 5 seconds..
+2026-04-25 00:03:03.139 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-25 00:03:03.141 -04:00 [INF] Hosting environment: Production
+2026-04-25 00:03:03.142 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-25 00:03:08.150 -04:00 [INF] [AGENT] ── Processing: 20 Microns (slug: 20-microns)
+2026-04-25 00:03:08.167 -04:00 [INF] Start processing HTTP request HEAD https://futurecaps.com/project/20-microns/
+2026-04-25 00:03:08.170 -04:00 [INF] Sending HTTP request HEAD https://futurecaps.com/project/20-microns/
+2026-04-25 00:03:09.874 -04:00 [INF] Received HTTP response headers after 1702.7764ms - 404
+2026-04-25 00:03:09.877 -04:00 [INF] End processing HTTP request after 1712.8087ms - 404
+2026-04-25 00:03:09.879 -04:00 [INF] [AGENT] Step 1: Generating article for 20 Microns...
+2026-04-25 00:03:09.880 -04:00 [INF] [ARTICLE] Generating SEO article for: 20 Microns
+2026-04-25 00:03:09.901 -04:00 [INF] Start processing HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:03:09.902 -04:00 [INF] Sending HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:04:15.498 -04:00 [INF] Received HTTP response headers after 65595.0389ms - 200
+2026-04-25 00:04:15.499 -04:00 [INF] End processing HTTP request after 65597.7715ms - 200
+2026-04-25 00:04:15.506 -04:00 [INF] [ARTICLE] Generated: "20 Microns Multibagger Stock 2026 Analysis: Deep Value Investing Opportunity"
+2026-04-25 00:04:15.506 -04:00 [INF] [AGENT] Step 2: Generating featured image for 20 Microns...
+2026-04-25 00:04:15.507 -04:00 [INF] [IMG] Reusing existing image: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\files\images\20-microns.png
+2026-04-25 00:04:15.507 -04:00 [INF] [AGENT] Step 3: Uploading image to WordPress...
+2026-04-25 00:04:15.514 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/media
+2026-04-25 00:04:15.514 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/media
+2026-04-25 00:04:17.549 -04:00 [INF] Received HTTP response headers after 2034.3192ms - 401
+2026-04-25 00:04:17.553 -04:00 [INF] End processing HTTP request after 2038.8932ms - 401
+2026-04-25 00:04:17.558 -04:00 [ERR] [WP] Media upload 401 Unauthorized: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 00:04:17.559 -04:00 [INF] [AGENT] Step 4: Creating new post for 20 Microns...
+2026-04-25 00:04:17.560 -04:00 [INF] [WP] Creating post: 20 Microns Multibagger Stock 2026 Analysis: Deep Value Investing Opportunity
+2026-04-25 00:04:17.573 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:04:17.574 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:04:17.719 -04:00 [INF] Received HTTP response headers after 145.0184ms - 429
+2026-04-25 00:04:17.724 -04:00 [INF] End processing HTTP request after 151.16ms - 429
+2026-04-25 00:04:17.729 -04:00 [WRN] [WP] 429 rate-limited — waiting 60s (attempt 1/4)...
+2026-04-25 00:09:35.858 -04:00 [INF] ==========================================
+2026-04-25 00:09:35.882 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 00:09:35.883 -04:00 [INF] ==========================================
+2026-04-25 00:09:35.883 -04:00 [INF] 
+2026-04-25 00:09:36.017 -04:00 [INF] ==================================================
+2026-04-25 00:09:36.018 -04:00 [INF]  TyzenR Wordpresser Agent v1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 00:09:36.019 -04:00 [INF] ==================================================
+2026-04-25 00:09:36.028 -04:00 [INF] [AGENT] Loaded 1345 companies from screens.csv.
+2026-04-25 00:09:36.029 -04:00 [INF] [AGENT] Today limits — Create: 0/1  Update: 0/0
+2026-04-25 00:09:36.029 -04:00 [INF] [AGENT] Waiting 5 seconds..
+2026-04-25 00:09:36.033 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-25 00:09:36.035 -04:00 [INF] Hosting environment: Production
+2026-04-25 00:09:36.036 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-25 00:09:41.061 -04:00 [INF] [AGENT] ── Processing: 20 Microns (slug: 20-microns)
+2026-04-25 00:09:41.107 -04:00 [INF] Start processing HTTP request HEAD https://futurecaps.com/project/20-microns/
+2026-04-25 00:09:41.116 -04:00 [INF] Sending HTTP request HEAD https://futurecaps.com/project/20-microns/
+2026-04-25 00:09:43.046 -04:00 [INF] Received HTTP response headers after 1920.0571ms - 404
+2026-04-25 00:09:43.065 -04:00 [INF] End processing HTTP request after 1965.7006ms - 404
+2026-04-25 00:09:43.076 -04:00 [INF] [AGENT] Step 1: Generating article for 20 Microns...
+2026-04-25 00:09:43.084 -04:00 [INF] [ARTICLE] Generating SEO article for: 20 Microns
+2026-04-25 00:09:43.169 -04:00 [INF] Start processing HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:09:43.174 -04:00 [INF] Sending HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:10:44.906 -04:00 [INF] Received HTTP response headers after 61729.8109ms - 200
+2026-04-25 00:10:44.918 -04:00 [INF] End processing HTTP request after 61748.8475ms - 200
+2026-04-25 00:10:44.933 -04:00 [INF] [ARTICLE] Generated: "20 Microns Multibagger Stock 2026 Analysis With Strong Growth"
+2026-04-25 00:10:44.936 -04:00 [INF] [AGENT] Step 2: Generating featured image for 20 Microns...
+2026-04-25 00:10:44.938 -04:00 [INF] [IMG] Reusing existing image: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\files\images\20-microns.png
+2026-04-25 00:10:44.940 -04:00 [INF] [AGENT] Step 3: Uploading image to WordPress...
+2026-04-25 00:10:44.954 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/media
+2026-04-25 00:10:44.956 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/media
+2026-04-25 00:10:46.863 -04:00 [INF] Received HTTP response headers after 1905.605ms - 401
+2026-04-25 00:10:46.875 -04:00 [INF] End processing HTTP request after 1920.5196ms - 401
+2026-04-25 00:10:46.885 -04:00 [ERR] [WP] Media upload 401 Unauthorized: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 00:10:46.890 -04:00 [INF] [AGENT] Step 4: Creating new post for 20 Microns...
+2026-04-25 00:10:46.893 -04:00 [INF] [WP] Creating post: 20 Microns Multibagger Stock 2026 Analysis With Strong Growth
+2026-04-25 00:10:46.928 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:10:46.930 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:10:47.212 -04:00 [INF] Received HTTP response headers after 279.1511ms - 429
+2026-04-25 00:10:47.216 -04:00 [INF] End processing HTTP request after 288.3678ms - 429
+2026-04-25 00:10:47.226 -04:00 [WRN] [WP] 429 rate-limited — waiting 60s (attempt 1/4)...
+2026-04-25 00:11:47.259 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:11:47.263 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:11:48.547 -04:00 [INF] Received HTTP response headers after 1279.7106ms - 401
+2026-04-25 00:11:48.554 -04:00 [INF] End processing HTTP request after 1294.6268ms - 401
+2026-04-25 00:11:48.565 -04:00 [ERR] [WP] POST 401 Unauthorized → https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:11:48.568 -04:00 [ERR] [WP] Response: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 00:11:48.643 -04:00 [ERR] [AGENT] Error processing 20 Microns
+System.Exception: WP API POST 401 Unauthorized: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+   at TyzenR.AgenticAI.Wordpresser.Services.WordPressApiService.SendPostRequestAsync(HttpMethod method, String url, Object payload, CancellationToken ct) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\Services\WordPressApiService.cs:line 223
+   at TyzenR.AgenticAI.Wordpresser.Services.WordPressApiService.CreatePostAsync(ArticleContent article, Nullable`1 featuredMediaId, CancellationToken ct) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\Services\WordPressApiService.cs:line 99
+   at TyzenR.AgenticAI.Wordpresser.WordpresserAgent.ExecuteAsync(CancellationToken stoppingToken) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\WordpresserAgent.cs:line 146
+2026-04-25 00:12:03.684 -04:00 [INF] [AGENT] ── Processing: 360 ONE (slug: 360-one)
+2026-04-25 00:12:03.693 -04:00 [INF] Start processing HTTP request HEAD https://futurecaps.com/project/360-one/
+2026-04-25 00:12:03.698 -04:00 [INF] Sending HTTP request HEAD https://futurecaps.com/project/360-one/
+2026-04-25 00:12:05.221 -04:00 [INF] Received HTTP response headers after 1518.335ms - 404
+2026-04-25 00:12:05.227 -04:00 [INF] End processing HTTP request after 1534.6745ms - 404
+2026-04-25 00:12:05.230 -04:00 [INF] [AGENT] Step 1: Generating article for 360 ONE...
+2026-04-25 00:12:05.232 -04:00 [INF] [ARTICLE] Generating SEO article for: 360 ONE
+2026-04-25 00:12:05.235 -04:00 [INF] Start processing HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:12:05.236 -04:00 [INF] Sending HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:13:20.813 -04:00 [INF] Received HTTP response headers after 75576.1497ms - 200
+2026-04-25 00:13:20.827 -04:00 [INF] End processing HTTP request after 75592.5133ms - 200
+2026-04-25 00:13:20.834 -04:00 [INF] [ARTICLE] Generated: "360 ONE Multibagger Stock 2026 Analysis: Wealth Management Giant with Strong Growth"
+2026-04-25 00:13:20.841 -04:00 [INF] [AGENT] Step 2: Generating featured image for 360 ONE...
+2026-04-25 00:13:20.852 -04:00 [INF] [IMG] Generating featured image for: 360 ONE
+2026-04-25 00:13:20.865 -04:00 [INF] Start processing HTTP request POST https://api.stability.ai/v2beta/stable-image/generate/core
+2026-04-25 00:13:20.870 -04:00 [INF] Sending HTTP request POST https://api.stability.ai/v2beta/stable-image/generate/core
+2026-04-25 00:13:28.159 -04:00 [INF] Received HTTP response headers after 7285.8328ms - 200
+2026-04-25 00:13:28.164 -04:00 [INF] End processing HTTP request after 7298.3424ms - 200
+2026-04-25 00:13:28.523 -04:00 [INF] [IMG] Saved: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\files\images\360-one.png
+2026-04-25 00:13:28.526 -04:00 [INF] [AGENT] Step 3: Uploading image to WordPress...
+2026-04-25 00:13:28.538 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/media
+2026-04-25 00:13:28.539 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/media
+2026-04-25 00:13:30.422 -04:00 [INF] Received HTTP response headers after 1881.4478ms - 401
+2026-04-25 00:13:30.439 -04:00 [INF] End processing HTTP request after 1900.9988ms - 401
+2026-04-25 00:13:30.449 -04:00 [ERR] [WP] Media upload 401 Unauthorized: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 00:13:30.454 -04:00 [INF] [AGENT] Step 4: Creating new post for 360 ONE...
+2026-04-25 00:13:30.457 -04:00 [INF] [WP] Creating post: 360 ONE Multibagger Stock 2026 Analysis: Wealth Management Giant with Strong Growth
+2026-04-25 00:13:30.463 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:13:30.467 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:13:31.667 -04:00 [INF] Received HTTP response headers after 1198.4362ms - 401
+2026-04-25 00:13:31.677 -04:00 [INF] End processing HTTP request after 1214.2436ms - 401
+2026-04-25 00:13:31.680 -04:00 [ERR] [WP] POST 401 Unauthorized → https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:13:31.684 -04:00 [ERR] [WP] Response: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 00:13:31.759 -04:00 [ERR] [AGENT] Error processing 360 ONE
+System.Exception: WP API POST 401 Unauthorized: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+   at TyzenR.AgenticAI.Wordpresser.Services.WordPressApiService.SendPostRequestAsync(HttpMethod method, String url, Object payload, CancellationToken ct) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\Services\WordPressApiService.cs:line 223
+   at TyzenR.AgenticAI.Wordpresser.Services.WordPressApiService.CreatePostAsync(ArticleContent article, Nullable`1 featuredMediaId, CancellationToken ct) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\Services\WordPressApiService.cs:line 99
+   at TyzenR.AgenticAI.Wordpresser.WordpresserAgent.ExecuteAsync(CancellationToken stoppingToken) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\WordpresserAgent.cs:line 146
+2026-04-25 00:13:46.766 -04:00 [INF] [AGENT] ── Processing: 3B Blackbio (slug: 3b-blackbio)
+2026-04-25 00:13:46.774 -04:00 [INF] Start processing HTTP request HEAD https://futurecaps.com/project/3b-blackbio/
+2026-04-25 00:13:46.775 -04:00 [INF] Sending HTTP request HEAD https://futurecaps.com/project/3b-blackbio/
+2026-04-25 00:13:48.328 -04:00 [INF] Received HTTP response headers after 1551.5189ms - 404
+2026-04-25 00:13:48.338 -04:00 [INF] End processing HTTP request after 1563.7791ms - 404
+2026-04-25 00:13:48.344 -04:00 [INF] [AGENT] Step 1: Generating article for 3B Blackbio...
+2026-04-25 00:13:48.346 -04:00 [INF] [ARTICLE] Generating SEO article for: 3B Blackbio
+2026-04-25 00:13:48.348 -04:00 [INF] Start processing HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:13:48.354 -04:00 [INF] Sending HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:15:08.466 -04:00 [INF] Received HTTP response headers after 80103.4911ms - 200
+2026-04-25 00:15:08.473 -04:00 [INF] End processing HTTP request after 80124.4117ms - 200
+2026-04-25 00:15:08.477 -04:00 [INF] [ARTICLE] Generated: "3B Blackbio Multibagger Stock 2026 Analysis: Diagnostics Hidden Gem Worth Watching"
+2026-04-25 00:15:08.479 -04:00 [INF] [AGENT] Step 2: Generating featured image for 3B Blackbio...
+2026-04-25 00:15:08.480 -04:00 [INF] [IMG] Generating featured image for: 3B Blackbio
+2026-04-25 00:15:08.482 -04:00 [INF] Start processing HTTP request POST https://api.stability.ai/v2beta/stable-image/generate/core
+2026-04-25 00:15:08.484 -04:00 [INF] Sending HTTP request POST https://api.stability.ai/v2beta/stable-image/generate/core
+2026-04-25 00:15:14.225 -04:00 [INF] Received HTTP response headers after 5739.0898ms - 200
+2026-04-25 00:15:14.228 -04:00 [INF] End processing HTTP request after 5746.5146ms - 200
+2026-04-25 00:15:14.577 -04:00 [INF] [IMG] Saved: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\files\images\3b-blackbio.png
+2026-04-25 00:15:14.578 -04:00 [INF] [AGENT] Step 3: Uploading image to WordPress...
+2026-04-25 00:15:14.589 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/media
+2026-04-25 00:15:14.590 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/media
+2026-04-25 00:15:16.412 -04:00 [INF] Received HTTP response headers after 1820.4309ms - 401
+2026-04-25 00:15:16.421 -04:00 [INF] End processing HTTP request after 1832.1164ms - 401
+2026-04-25 00:15:16.434 -04:00 [ERR] [WP] Media upload 401 Unauthorized: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 00:15:16.436 -04:00 [INF] [AGENT] Step 4: Creating new post for 3B Blackbio...
+2026-04-25 00:15:16.438 -04:00 [INF] [WP] Creating post: 3B Blackbio Multibagger Stock 2026 Analysis: Diagnostics Hidden Gem Worth Watching
+2026-04-25 00:15:16.441 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:15:16.443 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:15:17.565 -04:00 [INF] Received HTTP response headers after 1119.9995ms - 401
+2026-04-25 00:15:17.571 -04:00 [INF] End processing HTTP request after 1129.8739ms - 401
+2026-04-25 00:15:17.572 -04:00 [ERR] [WP] POST 401 Unauthorized → https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:15:17.572 -04:00 [ERR] [WP] Response: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 00:15:17.623 -04:00 [ERR] [AGENT] Error processing 3B Blackbio
+System.Exception: WP API POST 401 Unauthorized: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+   at TyzenR.AgenticAI.Wordpresser.Services.WordPressApiService.SendPostRequestAsync(HttpMethod method, String url, Object payload, CancellationToken ct) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\Services\WordPressApiService.cs:line 223
+   at TyzenR.AgenticAI.Wordpresser.Services.WordPressApiService.CreatePostAsync(ArticleContent article, Nullable`1 featuredMediaId, CancellationToken ct) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\Services\WordPressApiService.cs:line 99
+   at TyzenR.AgenticAI.Wordpresser.WordpresserAgent.ExecuteAsync(CancellationToken stoppingToken) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\WordpresserAgent.cs:line 146
+2026-04-25 00:15:32.631 -04:00 [INF] [AGENT] ── Processing: 3M India (slug: 3m-india)
+2026-04-25 00:15:32.635 -04:00 [INF] Start processing HTTP request HEAD https://futurecaps.com/project/3m-india/
+2026-04-25 00:15:32.639 -04:00 [INF] Sending HTTP request HEAD https://futurecaps.com/project/3m-india/
+2026-04-25 00:15:34.069 -04:00 [INF] Received HTTP response headers after 1426.5498ms - 404
+2026-04-25 00:15:34.073 -04:00 [INF] End processing HTTP request after 1437.4229ms - 404
+2026-04-25 00:15:34.076 -04:00 [INF] [AGENT] Step 1: Generating article for 3M India...
+2026-04-25 00:15:34.077 -04:00 [INF] [ARTICLE] Generating SEO article for: 3M India
+2026-04-25 00:15:34.079 -04:00 [INF] Start processing HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:15:34.080 -04:00 [INF] Sending HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:15:56.502 -04:00 [INF] ==========================================
+2026-04-25 00:15:56.532 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 00:15:56.533 -04:00 [INF] ==========================================
+2026-04-25 00:15:56.533 -04:00 [INF] 
+2026-04-25 00:15:56.676 -04:00 [INF] ==================================================
+2026-04-25 00:15:56.677 -04:00 [INF]  TyzenR Wordpresser Agent v1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 00:15:56.677 -04:00 [INF] ==================================================
+2026-04-25 00:15:56.688 -04:00 [INF] [AGENT] Loaded 1345 companies from screens.csv.
+2026-04-25 00:15:56.688 -04:00 [INF] [AGENT] Today limits — Create: 0/1  Update: 0/0
+2026-04-25 00:15:56.689 -04:00 [INF] [AGENT] Waiting 5 seconds..
+2026-04-25 00:15:56.692 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-25 00:15:56.694 -04:00 [INF] Hosting environment: Production
+2026-04-25 00:15:56.695 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-25 00:16:01.711 -04:00 [INF] [AGENT] ── Processing: 20 Microns (slug: 20-microns)
+2026-04-25 00:16:01.728 -04:00 [INF] Start processing HTTP request HEAD https://futurecaps.com/project/20-microns/
+2026-04-25 00:16:01.730 -04:00 [INF] Sending HTTP request HEAD https://futurecaps.com/project/20-microns/
+2026-04-25 00:16:02.028 -04:00 [INF] Received HTTP response headers after 295.5705ms - 429
+2026-04-25 00:16:02.033 -04:00 [INF] End processing HTTP request after 307.2597ms - 429
+2026-04-25 00:16:02.034 -04:00 [INF] [AGENT] Step 1: Generating article for 20 Microns...
+2026-04-25 00:16:02.035 -04:00 [INF] [ARTICLE] Generating SEO article for: 20 Microns
+2026-04-25 00:16:02.055 -04:00 [INF] Start processing HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:16:02.056 -04:00 [INF] Sending HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:17:03.415 -04:00 [INF] Received HTTP response headers after 61358.8798ms - 200
+2026-04-25 00:17:03.421 -04:00 [INF] End processing HTTP request after 61365.5144ms - 200
+2026-04-25 00:17:03.429 -04:00 [INF] [ARTICLE] Generated: "20 Microns Multibagger Stock 2026 Analysis With Strong Growth"
+2026-04-25 00:17:03.429 -04:00 [INF] [AGENT] Step 2: Generating featured image for 20 Microns...
+2026-04-25 00:17:03.431 -04:00 [INF] [IMG] Reusing existing image: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\files\images\20-microns.png
+2026-04-25 00:17:03.431 -04:00 [INF] [AGENT] Step 3: Uploading image to WordPress...
+2026-04-25 00:17:03.451 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/media
+2026-04-25 00:17:03.455 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/media
+2026-04-25 00:17:05.340 -04:00 [INF] Received HTTP response headers after 1882.8247ms - 401
+2026-04-25 00:17:05.344 -04:00 [INF] End processing HTTP request after 1893.1631ms - 401
+2026-04-25 00:17:05.352 -04:00 [ERR] [WP] Media upload 401 Unauthorized: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 00:17:05.354 -04:00 [INF] [AGENT] Step 4: Creating new post for 20 Microns...
+2026-04-25 00:17:05.356 -04:00 [INF] [WP] Creating post: 20 Microns Multibagger Stock 2026 Analysis With Strong Growth
+2026-04-25 00:17:05.381 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:17:05.384 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:17:05.533 -04:00 [INF] Received HTTP response headers after 146.5705ms - 429
+2026-04-25 00:17:05.540 -04:00 [INF] End processing HTTP request after 159.2639ms - 429
+2026-04-25 00:17:05.549 -04:00 [WRN] [WP] 429 rate-limited — waiting 60s (attempt 1/4)...
+2026-04-25 00:18:05.570 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:18:05.574 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:18:06.876 -04:00 [INF] Received HTTP response headers after 1300.7242ms - 401
+2026-04-25 00:18:06.882 -04:00 [INF] End processing HTTP request after 1312.8584ms - 401
+2026-04-25 00:18:06.890 -04:00 [ERR] [WP] POST 401 Unauthorized → https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:18:06.893 -04:00 [ERR] [WP] Response: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 00:18:07.004 -04:00 [ERR] [AGENT] Error processing 20 Microns
+System.Exception: WP API POST 401 Unauthorized: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+   at TyzenR.AgenticAI.Wordpresser.Services.WordPressApiService.SendPostRequestAsync(HttpMethod method, String url, Object payload, CancellationToken ct) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\Services\WordPressApiService.cs:line 223
+   at TyzenR.AgenticAI.Wordpresser.Services.WordPressApiService.CreatePostAsync(ArticleContent article, Nullable`1 featuredMediaId, CancellationToken ct) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\Services\WordPressApiService.cs:line 99
+   at TyzenR.AgenticAI.Wordpresser.WordpresserAgent.ExecuteAsync(CancellationToken stoppingToken) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\WordpresserAgent.cs:line 146
+2026-04-25 00:18:12.586 -04:00 [INF] ==========================================
+2026-04-25 00:18:12.611 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 00:18:12.612 -04:00 [INF] ==========================================
+2026-04-25 00:18:12.612 -04:00 [INF] 
+2026-04-25 00:18:12.746 -04:00 [INF] ==================================================
+2026-04-25 00:18:12.748 -04:00 [INF]  TyzenR Wordpresser Agent v1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 00:18:12.749 -04:00 [INF] ==================================================
+2026-04-25 00:18:12.761 -04:00 [INF] [AGENT] Loaded 1345 companies from screens.csv.
+2026-04-25 00:18:12.762 -04:00 [INF] [AGENT] Today limits — Create: 0/1  Update: 0/0
+2026-04-25 00:18:12.762 -04:00 [INF] [AGENT] Waiting 5 seconds..
+2026-04-25 00:18:12.767 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-25 00:18:12.769 -04:00 [INF] Hosting environment: Production
+2026-04-25 00:18:12.771 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-25 00:18:17.779 -04:00 [INF] [AGENT] ── Processing: 20 Microns (slug: 20-microns)
+2026-04-25 00:18:17.797 -04:00 [INF] Start processing HTTP request HEAD https://futurecaps.com/project/20-microns/
+2026-04-25 00:18:17.799 -04:00 [INF] Sending HTTP request HEAD https://futurecaps.com/project/20-microns/
+2026-04-25 00:18:19.438 -04:00 [INF] Received HTTP response headers after 1637.0197ms - 404
+2026-04-25 00:18:19.440 -04:00 [INF] End processing HTTP request after 1646.1885ms - 404
+2026-04-25 00:18:19.441 -04:00 [INF] [AGENT] Step 1: Generating article for 20 Microns...
+2026-04-25 00:18:19.443 -04:00 [INF] [ARTICLE] Generating SEO article for: 20 Microns
+2026-04-25 00:18:19.463 -04:00 [INF] Start processing HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:18:19.464 -04:00 [INF] Sending HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:19:30.758 -04:00 [INF] Received HTTP response headers after 71293.736ms - 200
+2026-04-25 00:19:30.762 -04:00 [INF] End processing HTTP request after 71299.7614ms - 200
+2026-04-25 00:19:30.772 -04:00 [INF] [ARTICLE] Generated: "20 Microns Multibagger Stock 2026 Analysis With Strong Growth"
+2026-04-25 00:19:30.773 -04:00 [INF] [AGENT] Step 2: Generating featured image for 20 Microns...
+2026-04-25 00:19:30.774 -04:00 [INF] [IMG] Reusing existing image: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\files\images\20-microns.png
+2026-04-25 00:19:30.774 -04:00 [INF] [AGENT] Step 3: Uploading image to WordPress...
+2026-04-25 00:19:30.781 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/media
+2026-04-25 00:19:30.781 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/media
+2026-04-25 00:19:32.587 -04:00 [INF] Received HTTP response headers after 1805.0394ms - 401
+2026-04-25 00:19:32.592 -04:00 [INF] End processing HTTP request after 1811.5479ms - 401
+2026-04-25 00:19:32.597 -04:00 [ERR] [WP] Media upload 401 Unauthorized: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 00:19:32.600 -04:00 [INF] [AGENT] Step 4: Creating new post for 20 Microns...
+2026-04-25 00:19:32.602 -04:00 [INF] [WP] Creating post: 20 Microns Multibagger Stock 2026 Analysis With Strong Growth
+2026-04-25 00:19:32.613 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:19:32.613 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:19:32.694 -04:00 [INF] Received HTTP response headers after 80.2503ms - 429
+2026-04-25 00:19:32.698 -04:00 [INF] End processing HTTP request after 85.0682ms - 429
+2026-04-25 00:19:32.704 -04:00 [WRN] [WP] 429 rate-limited — waiting 60s (attempt 1/4)...
+2026-04-25 00:24:16.282 -04:00 [INF] ==========================================
+2026-04-25 00:24:16.308 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 00:24:16.309 -04:00 [INF] ==========================================
+2026-04-25 00:24:16.309 -04:00 [INF] 
+2026-04-25 00:24:16.438 -04:00 [INF] ==================================================
+2026-04-25 00:24:16.448 -04:00 [INF]  TyzenR Wordpresser Agent v1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 00:24:16.450 -04:00 [INF] ==================================================
+2026-04-25 00:24:16.453 -04:00 [INF] [AGENT] Loaded 1345 companies from screens.csv.
+2026-04-25 00:24:16.454 -04:00 [INF] [AGENT] Today limits — Create: 0/1  Update: 0/0
+2026-04-25 00:24:16.454 -04:00 [INF] [AGENT] Waiting 5 seconds..
+2026-04-25 00:24:16.458 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-25 00:24:16.460 -04:00 [INF] Hosting environment: Production
+2026-04-25 00:24:16.461 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-25 00:24:21.476 -04:00 [INF] [AGENT] ── Processing: 20 Microns (slug: 20-microns)
+2026-04-25 00:24:21.495 -04:00 [INF] Start processing HTTP request HEAD https://futurecaps.com/project/20-microns/
+2026-04-25 00:24:21.498 -04:00 [INF] Sending HTTP request HEAD https://futurecaps.com/project/20-microns/
+2026-04-25 00:24:23.201 -04:00 [INF] Received HTTP response headers after 1699.6652ms - 404
+2026-04-25 00:24:23.207 -04:00 [INF] End processing HTTP request after 1714.3802ms - 404
+2026-04-25 00:24:23.209 -04:00 [INF] [AGENT] Step 1: Generating article for 20 Microns...
+2026-04-25 00:24:23.211 -04:00 [INF] [ARTICLE] Generating SEO article for: 20 Microns
+2026-04-25 00:24:23.232 -04:00 [INF] Start processing HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:24:23.234 -04:00 [INF] Sending HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:25:41.156 -04:00 [INF] Received HTTP response headers after 77921.8384ms - 200
+2026-04-25 00:25:41.160 -04:00 [INF] End processing HTTP request after 77927.5054ms - 200
+2026-04-25 00:25:41.165 -04:00 [INF] [ARTICLE] Generated: "20 Microns Multibagger Stock 2026 Analysis: Deep-Dive Value Investing Research"
+2026-04-25 00:25:41.166 -04:00 [INF] [AGENT] Step 2: Generating featured image for 20 Microns...
+2026-04-25 00:25:41.167 -04:00 [INF] [IMG] Reusing existing image: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\files\images\20-microns.png
+2026-04-25 00:25:41.167 -04:00 [INF] [AGENT] Step 3: Uploading image to WordPress...
+2026-04-25 00:25:41.173 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/media
+2026-04-25 00:25:41.174 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/media
+2026-04-25 00:25:43.170 -04:00 [INF] Received HTTP response headers after 1995.8547ms - 401
+2026-04-25 00:25:43.176 -04:00 [INF] End processing HTTP request after 2003.1074ms - 401
+2026-04-25 00:25:43.183 -04:00 [ERR] [WP] Media upload 401 Unauthorized: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 00:25:43.186 -04:00 [INF] [AGENT] Step 4: Creating new post for 20 Microns...
+2026-04-25 00:25:43.188 -04:00 [INF] [WP] Creating post: 20 Microns Multibagger Stock 2026 Analysis: Deep-Dive Value Investing Research
+2026-04-25 00:25:43.199 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:25:43.200 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:25:44.288 -04:00 [INF] Received HTTP response headers after 1086.5278ms - 401
+2026-04-25 00:25:44.293 -04:00 [INF] End processing HTTP request after 1093.7899ms - 401
+2026-04-25 00:25:44.295 -04:00 [ERR] [WP] POST 401 Unauthorized → https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:25:44.296 -04:00 [ERR] [WP] Response: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 00:25:44.333 -04:00 [ERR] [AGENT] Error processing 20 Microns
+System.Exception: WP API POST 401 Unauthorized: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+   at TyzenR.AgenticAI.Wordpresser.Services.WordPressApiService.SendPostRequestAsync(HttpMethod method, String url, Object payload, CancellationToken ct) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\Services\WordPressApiService.cs:line 223
+   at TyzenR.AgenticAI.Wordpresser.Services.WordPressApiService.CreatePostAsync(ArticleContent article, Nullable`1 featuredMediaId, CancellationToken ct) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\Services\WordPressApiService.cs:line 99
+   at TyzenR.AgenticAI.Wordpresser.WordpresserAgent.ExecuteAsync(CancellationToken stoppingToken) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\WordpresserAgent.cs:line 146
+2026-04-25 00:25:59.367 -04:00 [INF] [AGENT] ── Processing: 360 ONE (slug: 360-one)
+2026-04-25 00:25:59.370 -04:00 [INF] Start processing HTTP request HEAD https://futurecaps.com/project/360-one/
+2026-04-25 00:25:59.372 -04:00 [INF] Sending HTTP request HEAD https://futurecaps.com/project/360-one/
+2026-04-25 00:26:00.814 -04:00 [INF] Received HTTP response headers after 1440.3152ms - 404
+2026-04-25 00:26:00.818 -04:00 [INF] End processing HTTP request after 1447.4005ms - 404
+2026-04-25 00:26:00.819 -04:00 [INF] [AGENT] Step 1: Generating article for 360 ONE...
+2026-04-25 00:26:00.819 -04:00 [INF] [ARTICLE] Generating SEO article for: 360 ONE
+2026-04-25 00:26:00.820 -04:00 [INF] Start processing HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:26:00.820 -04:00 [INF] Sending HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:27:24.420 -04:00 [INF] Received HTTP response headers after 83599.0596ms - 200
+2026-04-25 00:27:24.430 -04:00 [INF] End processing HTTP request after 83610.6618ms - 200
+2026-04-25 00:27:24.436 -04:00 [INF] [ARTICLE] Generated: "360 ONE Multibagger Stock 2026 Analysis: Wealth Management Giant with Strong Growth"
+2026-04-25 00:27:24.437 -04:00 [INF] [AGENT] Step 2: Generating featured image for 360 ONE...
+2026-04-25 00:27:24.437 -04:00 [INF] [IMG] Reusing existing image: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\files\images\360-one.png
+2026-04-25 00:27:24.437 -04:00 [INF] [AGENT] Step 3: Uploading image to WordPress...
+2026-04-25 00:27:24.440 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/media
+2026-04-25 00:27:24.442 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/media
+2026-04-25 00:27:26.293 -04:00 [INF] Received HTTP response headers after 1850.287ms - 401
+2026-04-25 00:27:26.294 -04:00 [INF] End processing HTTP request after 1853.9586ms - 401
+2026-04-25 00:27:26.295 -04:00 [ERR] [WP] Media upload 401 Unauthorized: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 00:27:26.296 -04:00 [INF] [AGENT] Step 4: Creating new post for 360 ONE...
+2026-04-25 00:27:26.297 -04:00 [INF] [WP] Creating post: 360 ONE Multibagger Stock 2026 Analysis: Wealth Management Giant with Strong Growth
+2026-04-25 00:27:26.298 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:27:26.299 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:27:27.412 -04:00 [INF] Received HTTP response headers after 1112.1978ms - 401
+2026-04-25 00:27:27.420 -04:00 [INF] End processing HTTP request after 1121.579ms - 401
+2026-04-25 00:27:27.422 -04:00 [ERR] [WP] POST 401 Unauthorized → https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:27:27.422 -04:00 [ERR] [WP] Response: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 00:27:27.450 -04:00 [ERR] [AGENT] Error processing 360 ONE
+System.Exception: WP API POST 401 Unauthorized: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+   at TyzenR.AgenticAI.Wordpresser.Services.WordPressApiService.SendPostRequestAsync(HttpMethod method, String url, Object payload, CancellationToken ct) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\Services\WordPressApiService.cs:line 223
+   at TyzenR.AgenticAI.Wordpresser.Services.WordPressApiService.CreatePostAsync(ArticleContent article, Nullable`1 featuredMediaId, CancellationToken ct) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\Services\WordPressApiService.cs:line 99
+   at TyzenR.AgenticAI.Wordpresser.WordpresserAgent.ExecuteAsync(CancellationToken stoppingToken) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\WordpresserAgent.cs:line 146
+2026-04-25 00:27:42.454 -04:00 [INF] [AGENT] ── Processing: 3B Blackbio (slug: 3b-blackbio)
+2026-04-25 00:27:42.459 -04:00 [INF] Start processing HTTP request HEAD https://futurecaps.com/project/3b-blackbio/
+2026-04-25 00:27:42.462 -04:00 [INF] Sending HTTP request HEAD https://futurecaps.com/project/3b-blackbio/
+2026-04-25 00:27:43.999 -04:00 [INF] Received HTTP response headers after 1535.9944ms - 404
+2026-04-25 00:27:44.004 -04:00 [INF] End processing HTTP request after 1544.5477ms - 404
+2026-04-25 00:27:44.005 -04:00 [INF] [AGENT] Step 1: Generating article for 3B Blackbio...
+2026-04-25 00:27:44.005 -04:00 [INF] [ARTICLE] Generating SEO article for: 3B Blackbio
+2026-04-25 00:27:44.006 -04:00 [INF] Start processing HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:27:44.006 -04:00 [INF] Sending HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:29:08.606 -04:00 [INF] Received HTTP response headers after 84599.5873ms - 200
+2026-04-25 00:29:08.626 -04:00 [INF] End processing HTTP request after 84620.0921ms - 200
+2026-04-25 00:29:08.629 -04:00 [INF] [ARTICLE] Generated: "3B Blackbio Multibagger Stock 2026 Analysis with Strong Growth"
+2026-04-25 00:29:08.629 -04:00 [INF] [AGENT] Step 2: Generating featured image for 3B Blackbio...
+2026-04-25 00:29:08.629 -04:00 [INF] [IMG] Reusing existing image: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\files\images\3b-blackbio.png
+2026-04-25 00:29:08.629 -04:00 [INF] [AGENT] Step 3: Uploading image to WordPress...
+2026-04-25 00:29:08.631 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/media
+2026-04-25 00:29:08.632 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/media
+2026-04-25 00:29:10.560 -04:00 [INF] Received HTTP response headers after 1925.8394ms - 401
+2026-04-25 00:29:10.565 -04:00 [INF] End processing HTTP request after 1933.7486ms - 401
+2026-04-25 00:29:10.567 -04:00 [ERR] [WP] Media upload 401 Unauthorized: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 00:29:10.568 -04:00 [INF] [AGENT] Step 4: Creating new post for 3B Blackbio...
+2026-04-25 00:29:10.570 -04:00 [INF] [WP] Creating post: 3B Blackbio Multibagger Stock 2026 Analysis with Strong Growth
+2026-04-25 00:29:10.570 -04:00 [INF] Start processing HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:29:10.570 -04:00 [INF] Sending HTTP request POST https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:29:11.746 -04:00 [INF] Received HTTP response headers after 1175.2293ms - 401
+2026-04-25 00:29:11.752 -04:00 [INF] End processing HTTP request after 1181.9849ms - 401
+2026-04-25 00:29:11.754 -04:00 [ERR] [WP] POST 401 Unauthorized → https://futurecaps.com/wp-json/wp/v2/project
+2026-04-25 00:29:11.757 -04:00 [ERR] [WP] Response: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 00:29:11.785 -04:00 [ERR] [AGENT] Error processing 3B Blackbio
+System.Exception: WP API POST 401 Unauthorized: {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+   at TyzenR.AgenticAI.Wordpresser.Services.WordPressApiService.SendPostRequestAsync(HttpMethod method, String url, Object payload, CancellationToken ct) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\Services\WordPressApiService.cs:line 223
+   at TyzenR.AgenticAI.Wordpresser.Services.WordPressApiService.CreatePostAsync(ArticleContent article, Nullable`1 featuredMediaId, CancellationToken ct) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\Services\WordPressApiService.cs:line 99
+   at TyzenR.AgenticAI.Wordpresser.WordpresserAgent.ExecuteAsync(CancellationToken stoppingToken) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\WordpresserAgent.cs:line 146
+2026-04-25 00:29:26.801 -04:00 [INF] [AGENT] ── Processing: 3M India (slug: 3m-india)
+2026-04-25 00:29:26.807 -04:00 [INF] Start processing HTTP request HEAD https://futurecaps.com/project/3m-india/
+2026-04-25 00:29:26.808 -04:00 [INF] Sending HTTP request HEAD https://futurecaps.com/project/3m-india/
+2026-04-25 00:29:28.437 -04:00 [INF] Received HTTP response headers after 1627.9465ms - 404
+2026-04-25 00:29:28.439 -04:00 [INF] End processing HTTP request after 1631.8221ms - 404
+2026-04-25 00:29:28.440 -04:00 [INF] [AGENT] Step 1: Generating article for 3M India...
+2026-04-25 00:29:28.441 -04:00 [INF] [ARTICLE] Generating SEO article for: 3M India
+2026-04-25 00:29:28.442 -04:00 [INF] Start processing HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:29:28.443 -04:00 [INF] Sending HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:30:40.331 -04:00 [INF] Received HTTP response headers after 71886.6419ms - 200
+2026-04-25 00:30:40.357 -04:00 [INF] End processing HTTP request after 71914.893ms - 200
+2026-04-25 00:30:40.362 -04:00 [INF] [ARTICLE] Generated: "3M India Multibagger Stock 2026 Analysis with Strong Growth Potential"
+2026-04-25 00:30:40.365 -04:00 [INF] [AGENT] Step 2: Generating featured image for 3M India...
+2026-04-25 00:30:40.366 -04:00 [INF] [IMG] Generating featured image for: 3M India
+2026-04-25 00:30:40.367 -04:00 [INF] Start processing HTTP request POST https://api.stability.ai/v2beta/stable-image/generate/core
+2026-04-25 00:30:40.367 -04:00 [INF] Sending HTTP request POST https://api.stability.ai/v2beta/stable-image/generate/core
+2026-04-25 00:33:37.043 -04:00 [INF] ==========================================
+2026-04-25 00:33:37.067 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 00:33:37.068 -04:00 [INF] ==========================================
+2026-04-25 00:33:37.068 -04:00 [INF] 
+2026-04-25 00:33:37.194 -04:00 [INF] ==================================================
+2026-04-25 00:33:37.195 -04:00 [INF]  TyzenR Wordpresser Agent v1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 00:33:37.195 -04:00 [INF] ==================================================
+2026-04-25 00:33:37.218 -04:00 [ERR] [AGENT] Unhandled exception.
+System.FormatException: The input is not a valid Base-64 string as it contains a non-base 64 character, more than two padding characters, or an illegal character among the padding characters.
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at TyzenR.Publisher.Shared.SharedUtility.Decrypt(String cipherText) in D:\Github\TyzenR.Publisher\TyzenR.Publisher.Shared\Extensions\SharedUtility.cs:line 40
+   at TyzenR.Publisher.Shared.StringExtensions.Decrypt(String text) in D:\Github\TyzenR.Publisher\TyzenR.Publisher.Shared\Extensions\StringExtensions.cs:line 24
+   at TyzenR.AgenticAI.Wordpresser.WordpresserAgent.ExecuteAsync(CancellationToken stoppingToken) in D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser\WordpresserAgent.cs:line 55
+2026-04-25 00:33:37.243 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-25 00:33:37.245 -04:00 [INF] Hosting environment: Production
+2026-04-25 00:33:37.246 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-25 00:33:57.175 -04:00 [INF] ==========================================
+2026-04-25 00:33:57.199 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 00:33:57.200 -04:00 [INF] ==========================================
+2026-04-25 00:33:57.200 -04:00 [INF] 
+2026-04-25 00:33:57.346 -04:00 [INF] ==================================================
+2026-04-25 00:33:57.347 -04:00 [INF]  TyzenR Wordpresser Agent v1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 00:33:57.348 -04:00 [INF] ==================================================
+2026-04-25 00:33:57.359 -04:00 [INF] [AGENT] Loaded 1345 companies from screens.csv.
+2026-04-25 00:33:57.359 -04:00 [INF] [AGENT] Today limits — Create: 0/1  Update: 0/0
+2026-04-25 00:33:57.360 -04:00 [INF] [AGENT] Waiting 5 seconds..
+2026-04-25 00:33:57.363 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-25 00:33:57.366 -04:00 [INF] Hosting environment: Production
+2026-04-25 00:33:57.367 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-25 00:34:02.392 -04:00 [INF] [AGENT] ── Processing: 20 Microns (slug: 20-microns)
+2026-04-25 00:34:02.439 -04:00 [INF] Start processing HTTP request HEAD https://futurecaps.com/project/20-microns/
+2026-04-25 00:34:02.453 -04:00 [INF] Sending HTTP request HEAD https://futurecaps.com/project/20-microns/
+2026-04-25 00:34:02.897 -04:00 [INF] Received HTTP response headers after 436.6779ms - 429
+2026-04-25 00:34:02.905 -04:00 [INF] End processing HTTP request after 479.2343ms - 429
+2026-04-25 00:34:02.907 -04:00 [INF] [AGENT] Step 1: Generating article for 20 Microns...
+2026-04-25 00:34:02.911 -04:00 [INF] [ARTICLE] Generating SEO article for: 20 Microns
+2026-04-25 00:34:02.950 -04:00 [INF] Start processing HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 00:34:02.952 -04:00 [INF] Sending HTTP request POST https://api.anthropic.com/v1/messages
+2026-04-25 13:02:58.713 -04:00 [INF] ==========================================
+2026-04-25 13:02:58.737 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 13:02:58.738 -04:00 [INF] ==========================================
+2026-04-25 13:02:58.738 -04:00 [INF] 
+2026-04-25 13:03:00.043 -04:00 [INF] ==================================================
+2026-04-25 13:03:00.044 -04:00 [INF]  TyzenR Wordpresser Agent v1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 13:03:00.045 -04:00 [INF] ==================================================
+2026-04-25 13:04:02.526 -04:00 [INF] ==========================================
+2026-04-25 13:04:02.555 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 13:04:02.555 -04:00 [INF] ==========================================
+2026-04-25 13:04:02.556 -04:00 [INF] 
+2026-04-25 13:04:02.695 -04:00 [INF] ==================================================
+2026-04-25 13:04:02.696 -04:00 [INF]  TyzenR Wordpresser Agent v1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 13:04:02.697 -04:00 [INF] ==================================================
+2026-04-25 13:04:02.728 -04:00 [INF] Start processing HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-25 13:04:02.750 -04:00 [INF] Sending HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-25 13:04:02.779 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-25 13:04:02.779 -04:00 [INF] Hosting environment: Production
+2026-04-25 13:04:02.780 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-25 13:04:04.097 -04:00 [INF] Received HTTP response headers after 1344.2983ms - 401
+2026-04-25 13:04:04.100 -04:00 [INF] End processing HTTP request after 1376.6241ms - 401
+2026-04-25 13:04:04.103 -04:00 [ERR] [WP] Credential check FAILED (401): {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 13:04:04.104 -04:00 [ERR] [WP] → Go to WP Admin → Users → Profile → Application Passwords, revoke the old password, generate a new one, encrypt it with SharedUtility.Encrypt(), and update WordPressAppPassword_Encrypted in WordpresserConstants.
+2026-04-25 13:04:04.105 -04:00 [ERR] [AGENT] WordPress credential validation failed — aborting. See instructions above.
+2026-04-25 13:04:13.750 -04:00 [INF] ==========================================
+2026-04-25 13:04:13.777 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 13:04:13.778 -04:00 [INF] ==========================================
+2026-04-25 13:04:13.778 -04:00 [INF] 
+2026-04-25 13:04:13.910 -04:00 [INF] ==================================================
+2026-04-25 13:04:13.911 -04:00 [INF]  TyzenR Wordpresser Agent v1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 13:04:13.912 -04:00 [INF] ==================================================
+2026-04-25 13:04:13.935 -04:00 [INF] Start processing HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-25 13:04:13.938 -04:00 [INF] Sending HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-25 13:04:13.965 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-25 13:04:13.968 -04:00 [INF] Hosting environment: Production
+2026-04-25 13:04:13.969 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-25 13:04:14.183 -04:00 [INF] Received HTTP response headers after 243.0005ms - 429
+2026-04-25 13:04:14.186 -04:00 [INF] End processing HTTP request after 256.338ms - 429
+2026-04-25 13:04:14.188 -04:00 [ERR] [WP] Credential check FAILED (429): <!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>429 Too Many Requests</title>
+		<meta name="description" content="">
+		<meta name="author" content="">
+
+		<style>
+		body {
+			background-color: #f8f8f8;
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			color
+2026-04-25 13:04:14.189 -04:00 [ERR] [WP] → Go to WP Admin → Users → Profile → Application Passwords, revoke the old password, generate a new one, encrypt it with SharedUtility.Encrypt(), and update WordPressAppPassword_Encrypted in WordpresserConstants.
+2026-04-25 13:04:14.189 -04:00 [ERR] [AGENT] WordPress credential validation failed — aborting. See instructions above.
+2026-04-25 13:04:18.313 -04:00 [INF] ==========================================
+2026-04-25 13:04:18.337 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 13:04:18.338 -04:00 [INF] ==========================================
+2026-04-25 13:04:18.338 -04:00 [INF] 
+2026-04-25 13:04:18.476 -04:00 [INF] ==================================================
+2026-04-25 13:04:18.477 -04:00 [INF]  TyzenR Wordpresser Agent v1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 13:04:18.477 -04:00 [INF] ==================================================
+2026-04-25 13:04:18.503 -04:00 [INF] Start processing HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-25 13:04:18.506 -04:00 [INF] Sending HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-25 13:04:18.534 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-25 13:04:18.535 -04:00 [INF] Hosting environment: Production
+2026-04-25 13:04:18.536 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-25 13:04:18.754 -04:00 [INF] Received HTTP response headers after 247.1018ms - 429
+2026-04-25 13:04:18.757 -04:00 [INF] End processing HTTP request after 258.6168ms - 429
+2026-04-25 13:04:18.759 -04:00 [ERR] [WP] Credential check FAILED (429): <!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>429 Too Many Requests</title>
+		<meta name="description" content="">
+		<meta name="author" content="">
+
+		<style>
+		body {
+			background-color: #f8f8f8;
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			color
+2026-04-25 13:04:18.760 -04:00 [ERR] [WP] → Go to WP Admin → Users → Profile → Application Passwords, revoke the old password, generate a new one, encrypt it with SharedUtility.Encrypt(), and update WordPressAppPassword_Encrypted in WordpresserConstants.
+2026-04-25 13:04:18.760 -04:00 [ERR] [AGENT] WordPress credential validation failed — aborting. See instructions above.
+2026-04-25 13:04:38.858 -04:00 [INF] ==========================================
+2026-04-25 13:04:38.884 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 13:04:38.884 -04:00 [INF] ==========================================
+2026-04-25 13:04:38.885 -04:00 [INF] 
+2026-04-25 13:04:39.051 -04:00 [INF] Start processing HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-25 13:04:39.054 -04:00 [INF] Sending HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-25 13:04:39.084 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-25 13:04:39.085 -04:00 [INF] Hosting environment: Production
+2026-04-25 13:04:39.086 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-25 13:04:39.301 -04:00 [INF] Received HTTP response headers after 244.6352ms - 429
+2026-04-25 13:04:39.303 -04:00 [INF] End processing HTTP request after 257.8123ms - 429
+2026-04-25 13:04:39.305 -04:00 [ERR] [WP] Credential check FAILED (429): <!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>429 Too Many Requests</title>
+		<meta name="description" content="">
+		<meta name="author" content="">
+
+		<style>
+		body {
+			background-color: #f8f8f8;
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			color
+2026-04-25 13:04:39.306 -04:00 [ERR] [WP] → Go to WP Admin → Users → Profile → Application Passwords, revoke the old password, generate a new one, encrypt it with SharedUtility.Encrypt(), and update WordPressAppPassword_Encrypted in WordpresserConstants.
+2026-04-25 13:04:39.306 -04:00 [ERR] [AGENT] WordPress credential validation failed — aborting. See instructions above.
+2026-04-25 13:06:19.430 -04:00 [INF] ==========================================
+2026-04-25 13:06:19.455 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 13:06:19.456 -04:00 [INF] ==========================================
+2026-04-25 13:06:19.456 -04:00 [INF] 
+2026-04-25 13:06:19.687 -04:00 [INF] Start processing HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-25 13:06:19.690 -04:00 [INF] Sending HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-25 13:06:19.718 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-25 13:06:19.719 -04:00 [INF] Hosting environment: Production
+2026-04-25 13:06:19.719 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-25 13:06:19.938 -04:00 [INF] Received HTTP response headers after 246.157ms - 429
+2026-04-25 13:06:19.940 -04:00 [INF] End processing HTTP request after 258.4677ms - 429
+2026-04-25 13:06:19.942 -04:00 [ERR] [WP] Credential check FAILED (429): <!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>429 Too Many Requests</title>
+		<meta name="description" content="">
+		<meta name="author" content="">
+
+		<style>
+		body {
+			background-color: #f8f8f8;
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			color
+2026-04-25 13:06:19.943 -04:00 [ERR] [WP] → Go to WP Admin → Users → Profile → Application Passwords, revoke the old password, generate a new one, encrypt it with SharedUtility.Encrypt(), and update WordPressAppPassword_Encrypted in WordpresserConstants.
+2026-04-25 13:06:19.943 -04:00 [ERR] [AGENT] WordPress credential validation failed — aborting. See instructions above.
+2026-04-25 13:07:47.241 -04:00 [INF] ==========================================
+2026-04-25 13:07:47.258 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 13:07:47.259 -04:00 [INF] ==========================================
+2026-04-25 13:07:47.259 -04:00 [INF] 
+2026-04-25 13:07:47.392 -04:00 [INF] Start processing HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-25 13:07:47.395 -04:00 [INF] Sending HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-25 13:07:47.402 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-25 13:07:47.403 -04:00 [INF] Hosting environment: Production
+2026-04-25 13:07:47.403 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-25 13:07:48.504 -04:00 [INF] Received HTTP response headers after 1105.843ms - 401
+2026-04-25 13:07:48.508 -04:00 [INF] End processing HTTP request after 1120.9546ms - 401
+2026-04-25 13:07:48.511 -04:00 [ERR] [WP] Credential check FAILED (401): {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 13:07:48.512 -04:00 [ERR] [WP] → Go to WP Admin → Users → Profile → Application Passwords, revoke the old password, generate a new one, encrypt it with SharedUtility.Encrypt(), and update WordPressAppPassword_Encrypted in WordpresserConstants.
+2026-04-25 13:07:48.513 -04:00 [ERR] [AGENT] WordPress credential validation failed — aborting. See instructions above.
+2026-04-25 13:07:54.163 -04:00 [INF] ==========================================
+2026-04-25 13:07:54.179 -04:00 [INF]  TyzenR Wordpresser Agent 1.0 (SEO Stock Research Articles for Futurecaps.com)
+2026-04-25 13:07:54.180 -04:00 [INF] ==========================================
+2026-04-25 13:07:54.180 -04:00 [INF] 
+2026-04-25 13:07:54.426 -04:00 [INF] Start processing HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-25 13:07:54.429 -04:00 [INF] Sending HTTP request GET https://futurecaps.com/wp-json/wp/v2/users/me
+2026-04-25 13:07:54.437 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-25 13:07:54.438 -04:00 [INF] Hosting environment: Production
+2026-04-25 13:07:54.439 -04:00 [INF] Content root path: D:\Github\TyzenR.AgenticAI\TyzenR.AgenticAI.Wordpresser
+2026-04-25 13:07:55.521 -04:00 [INF] Received HTTP response headers after 1089.323ms - 401
+2026-04-25 13:07:55.524 -04:00 [INF] End processing HTTP request after 1103.4509ms - 401
+2026-04-25 13:07:55.526 -04:00 [ERR] [WP] Credential check FAILED (401): {"code":"incorrect_password","message":"The provided password is an invalid application password.","data":{"status":401}}
+2026-04-25 13:07:55.527 -04:00 [ERR] [WP] → Go to WP Admin → Users → Profile → Application Passwords, revoke the old password, generate a new one, encrypt it with SharedUtility.Encrypt(), and update WordPressAppPassword_Encrypted in WordpresserConstants.
+2026-04-25 13:07:55.527 -04:00 [ERR] [AGENT] WordPress credential validation failed — aborting. See instructions above.
